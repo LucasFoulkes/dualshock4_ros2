@@ -1,0 +1,14 @@
+dualshock4_bluetooth_manager:
+  ros__parameters:
+    # BlueZ adapter. Most laptops and Raspberry Pis expose the first radio as hci0.
+    adapter: hci0
+
+game_controller_node:
+  ros__parameters:
+    # SDL device 0 is selected after the Bluetooth manager connects a controller.
+    device_id: 0
+    device_name: ""
+    deadzone: 0.05
+    autorepeat_rate: 20.0
+    sticky_buttons: false
+    coalesce_interval_ms: 1
