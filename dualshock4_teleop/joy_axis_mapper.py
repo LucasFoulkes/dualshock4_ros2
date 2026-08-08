@@ -10,7 +10,7 @@ from std_msgs.msg import Float32
 
 
 JOY_TIMEOUT_NS = 500_000_000
-PUBLISH_PERIOD_S = 0.05
+PUBLISH_PERIOD_S = 1.0 / 50.0
 
 
 def map_axis(value, deadzone, invert, scale):

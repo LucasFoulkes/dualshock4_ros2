@@ -9,7 +9,7 @@ publication remain the responsibility of `dualshock4_bringup`.
 - Subscribes: `/joy` (`sensor_msgs/msg/Joy`)
 - Publishes: `/actuators/steering/command` (`std_msgs/msg/Float32`)
 - Output range: `[-1.0, 1.0]`
-- Publishes at 20 Hz only while the deadman button is held
+- Publishes at 50 Hz only while the deadman button is held
 
 The default SDL mapping uses left-stick horizontal (axis 0) and L1
 (button 9). Keep `game_controller_node` at `autorepeat_rate: 20.0` so
