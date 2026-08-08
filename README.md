@@ -28,9 +28,7 @@ source install/setup.bash
 ```bash
 source /opt/ros/jazzy/setup.bash
 source ~/ros2_ws/install/setup.bash
-ros2 run dualshock4_teleop joy_axis_mapper \
-  --ros-args --params-file \
-  $(ros2 pkg prefix dualshock4_teleop)/share/dualshock4_teleop/config/steering.yaml
+ros2 run dualshock4_teleop joy_axis_mapper
 ```
 
 Start `dualshock4_bringup` separately first. Start
