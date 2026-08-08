@@ -1,0 +1,8 @@
+joy_axis_mapper:
+  ros__parameters:
+    axis: 0
+    deadman_button: 9
+    deadzone: 0.0
+    invert: false
+    scale: 1.0
+    output_topic: "/actuators/steering/command"
